@@ -1,0 +1,129 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+header {
+  /* display: flex; */
+  background-color: #ffffff;
+}
+.alert {
+  background-color: black;
+  padding: 5px;
+}
+.alertHeading {
+  color: white;
+  text-align: center;
+}
+.alert-Dropdown {
+  /* visibility: hidden; */
+  display: none;
+}
+.Logo {
+  /* border: thin solid black; */
+  width: 90px;
+  /* border: thin solid black; */
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* border: thin solid black; */
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  width: 95%;
+  margin: auto;
+  padding-bottom: 10px;
+}
+nav ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+.menu-list li {
+  list-style-type: none;
+}
+.menu-list a {
+  text-decoration: none;
+  color: black;
+}
+.searchBar {
+  position: relative;
+  /* padding: 10px; */
+  /* width: 100px; */
+}
+.searchBar input {
+  width: 100%;
+  padding: 8px 8px 8px 3px;
+}
+.searchBar i {
+  position: absolute;
+  top: 30%;
+  left: 150px;
+}
+.fall-sale {
+  color: #161708;
+  text-align: center;
+  background-color: #eceff1;
+  padding: 12px;
+}
+.heroSect {
+  background: url(./Images/HeroSect\ PIC.jpg) right center/cover no-repeat;
+  height: 80vh;
+}
+.heroText {
+  padding-top: 350px;
+  padding-left: 100px;
+}
+.heroText1 {
+  /* border: thin solid black; */
+  width: max-content;
+  padding: 5px;
+  background-color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.2em;
+  font-weight: 600;
+}
+.heroText2 {
+  /* border: thin solid black; */
+  width: max-content;
+  padding: 5px;
+  margin-top: 10px;
+  background-color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.8em;
+  /* font-weight: 700; */
+}
+.heroText3 {
+  width: max-content;
+  padding: 5px;
+  margin-top: 5px;
+  background-color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.8em;
+}
+.heroText a {
+  text-decoration: none;
+  border: thin solid black;
+  color: black;
+  background-color: white;
+  padding: 7px;
+  padding-right: 30px;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+}
+.heroLinks {
+  margin-top: 20px;
+}
+.shopNow img{
+  width: 300px;
+}
+.shopNow-Container{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  width: 90%;
+  margin: auto;
+}
+.shopNow-Heading{
+  
+}
